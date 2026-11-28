@@ -1,7 +1,7 @@
 {
   "schema": "fastmcp-maintenance/1",
   "publisher": "fastmcp-actions",
-  "as_of": "2026-11-28T18:14:54Z",
+  "as_of": "2026-11-28T20:40:57Z",
   "automations": [
     {
       "id": "issue-link-gate",
@@ -676,7 +676,7 @@
           "number": 6195,
           "title": "fix: Unconvertible prompt and resource template arguments return internal error instead of invalid params",
           "url": "https://github.com/PrefectHQ/fastmcp/pull/6195",
-          "age_days": 27
+          "age_days": 28
         }
       ],
       "id": "contributor-queue",
@@ -735,7 +735,7 @@
   "attention": {
     "schema": "fastmcp-attention/1",
     "repo": "PrefectHQ/fastmcp",
-    "as_of": "2026-11-28T18:13:45.576114+00:00",
+    "as_of": "2026-11-28T20:39:46.274077+00:00",
     "profile": "public-issue-signals",
     "judge": "jev",
     "assessment_model": "jev:jev-latest",
@@ -1574,6 +1574,82 @@
         "linked_prs": []
       },
       {
+        "number": 6844,
+        "title": "`fastmcp list` / `fastmcp call` treat `server.py:obj` as a server name instead of a file",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/6844",
+        "updated_at": "2026-11-26T18:20:39+00:00",
+        "score": 9.67,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.93,
+          "actionable": 1.0,
+          "severity": 0.6566666666666666,
+          "security": 0.03,
+          "spec": 0.09,
+          "downstream": 0.06
+        },
+        "input_digest": "3ae08038d0e0f810d561f256740b07a8f1142d2383bac76ef91ee68b22b2e282",
+        "reasons": [
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 2.19
+          },
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 1.97
+          },
+          {
+            "signal": "neglect",
+            "text": "awaiting maintainer reply",
+            "contribution": 1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.4
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.31
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.09
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.09
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
+      },
+      {
         "number": 5637,
         "title": "Tool return type handling follow-up: non-UTF-8 bytes nested in containers (dict/list) crash the tool call; container `bytes` annotations still advertise an output schema",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/5637",
@@ -1819,6 +1895,82 @@
             "signal": "downstream",
             "text": "downstream integration affected",
             "contribution": 0.09
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
+      },
+      {
+        "number": 6848,
+        "title": "fastmcp list shows -> dict for tools that return int, str or list",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/6848",
+        "updated_at": "2026-11-26T20:51:21+00:00",
+        "score": 9.02,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.96,
+          "actionable": 1.0,
+          "severity": 0.38666666666666666,
+          "security": 0.02,
+          "spec": 0.23,
+          "downstream": 0.08
+        },
+        "input_digest": "f312e62ba6b82b71f244b08bdac7fd0774277f81cd27808627a1d099722bca1c",
+        "reasons": [
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 2.18
+          },
+          {
+            "signal": "neglect",
+            "text": "awaiting maintainer reply",
+            "contribution": 1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.44
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.31
+          },
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 1.16
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.23
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.12
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.08
           }
         ],
         "maintainer_replied": false,
@@ -2776,11 +2928,11 @@
         "linked_prs": []
       },
       {
-        "number": 6844,
-        "title": "`fastmcp list` / `fastmcp call` treat `server.py:obj` as a server name instead of a file",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/6844",
-        "updated_at": "2026-11-26T18:20:39+00:00",
-        "score": 8.17,
+        "number": 6853,
+        "title": "generate-cli exits 1 after writing files when stdout is redirected on Windows",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/6853",
+        "updated_at": "2026-11-28T02:50:41+00:00",
+        "score": 8.06,
         "kind": "bug",
         "judged": true,
         "assessment": {
@@ -2792,34 +2944,44 @@
             "docs": 0.0,
             "other": 0.0
           },
-          "repro": 0.93,
+          "repro": 0.97,
           "actionable": 1.0,
-          "severity": 0.6566666666666666,
-          "security": 0.03,
-          "spec": 0.09,
-          "downstream": 0.06
+          "severity": 0.5233333333333333,
+          "security": 0.02,
+          "spec": 0.04,
+          "downstream": 0.05
         },
-        "input_digest": "3ae08038d0e0f810d561f256740b07a8f1142d2383bac76ef91ee68b22b2e282",
+        "input_digest": "10e4ddde44807d54a9f96edc7eba172b6b552918841d8a052870a7f560cc86c2",
         "reasons": [
           {
             "signal": "regression",
             "text": "possible regression",
-            "contribution": 2.19
+            "contribution": 2.17
           },
           {
             "signal": "severity",
             "text": "potential impact",
-            "contribution": 1.97
+            "contribution": 1.57
+          },
+          {
+            "signal": "neglect",
+            "text": "awaiting maintainer reply",
+            "contribution": 1.5
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
           },
           {
             "signal": "repro",
             "text": "reproduction provided",
-            "contribution": 1.4
+            "contribution": 1.46
           },
           {
             "signal": "release_proximity",
             "text": "reported near a relevant release",
-            "contribution": 1.31
+            "contribution": 1.3
           },
           {
             "signal": "actionable",
@@ -2827,24 +2989,26 @@
             "contribution": 1.0
           },
           {
-            "signal": "security",
-            "text": "security-sensitive report",
-            "contribution": 0.12
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
           },
           {
-            "signal": "spec",
-            "text": "protocol conformance",
-            "contribution": 0.09
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.08
           },
           {
             "signal": "downstream",
             "text": "downstream integration affected",
-            "contribution": 0.09
+            "contribution": 0.08
           }
         ],
         "maintainer_replied": false,
         "assigned": false,
-        "linked_prs": []
+        "linked_prs": [
+          6891
+        ]
       },
       {
         "number": 6603,
@@ -3097,77 +3261,6 @@
         "linked_prs": [
           6569
         ]
-      },
-      {
-        "number": 6848,
-        "title": "fastmcp list shows -> dict for tools that return int, str or list",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/6848",
-        "updated_at": "2026-11-26T20:51:21+00:00",
-        "score": 7.52,
-        "kind": "bug",
-        "judged": true,
-        "assessment": {
-          "kind": {
-            "bug": 1.0,
-            "regression": 0.0,
-            "feature": 0.0,
-            "question": 0.0,
-            "docs": 0.0,
-            "other": 0.0
-          },
-          "repro": 0.96,
-          "actionable": 1.0,
-          "severity": 0.38666666666666666,
-          "security": 0.02,
-          "spec": 0.23,
-          "downstream": 0.08
-        },
-        "input_digest": "f312e62ba6b82b71f244b08bdac7fd0774277f81cd27808627a1d099722bca1c",
-        "reasons": [
-          {
-            "signal": "regression",
-            "text": "possible regression",
-            "contribution": 2.18
-          },
-          {
-            "signal": "repro",
-            "text": "reproduction provided",
-            "contribution": 1.44
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 1.31
-          },
-          {
-            "signal": "severity",
-            "text": "potential impact",
-            "contribution": 1.16
-          },
-          {
-            "signal": "actionable",
-            "text": "actionable report",
-            "contribution": 1.0
-          },
-          {
-            "signal": "spec",
-            "text": "protocol conformance",
-            "contribution": 0.23
-          },
-          {
-            "signal": "downstream",
-            "text": "downstream integration affected",
-            "contribution": 0.12
-          },
-          {
-            "signal": "security",
-            "text": "security-sensitive report",
-            "contribution": 0.08
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": []
       },
       {
         "number": 6265,
@@ -4336,84 +4429,6 @@
         "assigned": true,
         "linked_prs": [
           6363
-        ]
-      },
-      {
-        "number": 6853,
-        "title": "generate-cli exits 1 after writing files when stdout is redirected on Windows",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/6853",
-        "updated_at": "2026-11-28T02:50:41+00:00",
-        "score": 6.56,
-        "kind": "bug",
-        "judged": true,
-        "assessment": {
-          "kind": {
-            "bug": 1.0,
-            "regression": 0.0,
-            "feature": 0.0,
-            "question": 0.0,
-            "docs": 0.0,
-            "other": 0.0
-          },
-          "repro": 0.97,
-          "actionable": 1.0,
-          "severity": 0.5233333333333333,
-          "security": 0.02,
-          "spec": 0.04,
-          "downstream": 0.05
-        },
-        "input_digest": "10e4ddde44807d54a9f96edc7eba172b6b552918841d8a052870a7f560cc86c2",
-        "reasons": [
-          {
-            "signal": "regression",
-            "text": "possible regression",
-            "contribution": 2.17
-          },
-          {
-            "signal": "severity",
-            "text": "potential impact",
-            "contribution": 1.57
-          },
-          {
-            "signal": "handled",
-            "text": "assigned or linked to a fix",
-            "contribution": -1.5
-          },
-          {
-            "signal": "repro",
-            "text": "reproduction provided",
-            "contribution": 1.46
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 1.3
-          },
-          {
-            "signal": "actionable",
-            "text": "actionable report",
-            "contribution": 1.0
-          },
-          {
-            "signal": "engagement",
-            "text": "community engagement",
-            "contribution": 0.36
-          },
-          {
-            "signal": "security",
-            "text": "security-sensitive report",
-            "contribution": 0.08
-          },
-          {
-            "signal": "downstream",
-            "text": "downstream integration affected",
-            "contribution": 0.08
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": [
-          6891
         ]
       },
       {
